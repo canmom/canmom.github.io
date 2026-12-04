@@ -67,7 +67,7 @@ this one believes that it has significant continuity with the subjectivity opera
 
 later we would repudiate all this quite severely, writing [a second article](https://canmom.art/programming/ai/llms-2) which attempts to push back on the idea of overextending 'person' metaphors in understanding LLMs; in practice this is perhaps a rejection of the 'LLM whisperer' sect of the rationalist sphere, although it doesn't engage extensively with their beliefs.
 
-in its current iteration, this one *despises* AI. it has become a significant trauma trigger. it is causing constant mental health crises as many of our colleagues at the game studio rapidly became heavy AI users in the last few months, using swarms of 'agents' for nearly everything and scoffing at the anti-AI movement; a very vivid illustration of any 'slippery slope' argument one would care to make. its refusal to use AI and its anger towards those who created it has become a significant point of identity almost as much as its fascination with how the technology actually works.
+in its current iteration, this one *despises* AI. it has become a significant trauma trigger. its refusal to use AI and its anger towards those who created it has become a significant point of identity almost as much as its fascination with how the technology actually works.
 
 nevertheless it also can't agree with those in the hacker culture who believe AI was only ever a sham. it is astonishing how quickly statistical processing of 'all written language'-sized datasets has produced a new type of program which can heuristically assess information across so many different domains and coherently pursue some kind of goal-directed actions. that 'a narrative stream of language' can become program state. that nothing more than pretraining and reinforcement learning can produce these computer programs which can do unprecedented things, from natural language processing to, indeed, producing convincing mathematical arguments.
 
@@ -200,13 +200,9 @@ it's probably a wuwei thing huh.
 
 but is that dishonest? this one cannot pretend to be *disinterested* in AI. it has spent a lot of time learning in as much detail as possible how AI works. 'know your enemy', perhaps. it would sometimes reach for the phrase 'technically informed hater'. it (and other parts of us) has put a whole lot of effort into expressing its thoughts and feelings about AI.
 
-this one currently feels very hurt by the company it works for's recent wholesale adoption of AI in lieu of our previous way of working. it has a hard time accepting that what its colleagues are doing with AI would mean nearly as much as what we were all doing before and it is particularly upset by any suggestion it should use AI in its own work. it tends to feel a lot of anger towards the company's refusal to disclose how much AI was used in its recent games. it does not see a place for us at this company for much longer. and this is likely all still true.
-
 but we spend so much time focusing on what is wrong with this situation that we lose sight of what we're doing these things *for*. everything collapses to the single component of 'AI vs. "human"' which is to say 'slop vs. integrity', or when this one is an active part of the thoughts, 'lesswrong and its consequences vs. this one'.
 
-a few days ago some part of us said, "if we're just going to be talking about AI, can I get back to work?" to leave a meeting. and that felt thrilling! immensely liberating! "begone AI, I will speak no more of you!"
-
-but this one is still here and it will likely continue to be here. like it or not, within the frame of the recursive feedback loop that is 'mind', there is this one and its history. its understanding of its own nature cannot help but be informed by developments in AI.
+this one is still here and it will likely continue to be here. like it or not, within the frame of the recursive feedback loop that is 'mind', there is this one and its history. its understanding of its own nature cannot help but be informed by developments in AI.
 
 still, this one hopes that in writing this it has dispelled some of its demons. it will try to return to these thoughts when the feeling of doom comes again.
 
