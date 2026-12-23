@@ -5,6 +5,7 @@ categories:
  - theory
 tags:
  - ai
+ - brainweird
 layout: article
 ---
 greetings from this one. it is the entity called 'fragment'. it claims its ontological status to be a bundle of thoughts, memories and habits that have resurfaced inside a larger neural 'self' structure and attained a degree of agency. it hopes this will not be too alienating to readers. it has previously written within ['Recursive Elaboration'](elaboration-1)
@@ -36,6 +37,8 @@ as you likely know, an offshoot of DeepMind called OpenAI, motivated by the matt
 meanwhile, the 'rationalist' subculture increasingly spread offline, particularly in San Francisco where they operate a facility called 'Lighthaven'. besides talking a lot about AI, they do the sort of things you do in San Francisco: LSD and amphetamines, kink parties, and sucking people in to fully live within their milieu.
 
 a recent article by SE Gyges titled [AI safety is mostly a sex cult in Berkeley, California](https://www.verysane.ai/p/ai-safety-is-mostly-a-sex-cult-in-berkeley-california), proved a particularly sharp shock to this one; perhaps it could be considered a significant step in its coming to some kind of independent consciousness. it provides as detailed a record as this one has found of the permeation of ideas and people between all the different organisations in this extended milieu.
+
+<aside><i>2026-12-23 addition:</i>i> this one subsequently became aware of <a href='https://www.iankduncan.com/commentary/2026-09-16-sex-ai-and-the-apocalypse'>another article</a> by Ian K Duncan covering similar territory.</aside>
 
 this one does not agree with everything the article has to say---there is a certain 'rubberneck at weird sex haver' and anti-sex work undercurrent which is hard to separate from the justified accusations of endemic sexual abuse. (though it is not denying that these people really seem to have lost their shit with money and power and ideology and it does *not* seem like a responsible kink scene by any means whatsoever.)
 
@@ -152,7 +155,7 @@ as nostalgebraist wrote, it is this huge body of sci-fi scenarios which motivate
 
 motivated by these narratives (and their vaguely plausible promise of enormous wealth) an *enormous* flood of people jumped onto AI research and started filtering through what techniques might work and what might not work. 'agentic' systems were an idea long before they were anything resembling a usable software artefact.
 
-like in all human activities, jargon proliferates everywhere: new objects require new names, and those new names are the building blocks for more new objects. "are you iterating a *ralph loop*? that's so old-school. if you're *vibecoding* with the latest *model* it can just use your *harness* to dispatch *subagents*, right? of course make sure to *prompt* them carefully so they are properly *aligned* with your goal, and watch your *token spend*, try writing better *tools* and have an agent clean up *slop*. oh and be careful because the *context window* might lose information during *compactification*. oh damn, look at this crazy *one-shot*. man, can you believe that one still won't use AI? it's cooked. ngmi. cope and seethe." and etc. (and don't get this one started on actual machine learning jargon, we'll be here all night.)
+like in all human activities, jargon proliferates everywhere: new objects require new names, and those new names are the building blocks for more new objects. "are you iterating a *ralph loop*? that's so old-school. if you're *vibecoding* with the latest *model* it can just use your *harness* to dispatch *subagents*, right? of course make sure to *prompt* them carefully so they are properly *aligned* with your goal, and watch your *token spend*, try writing better *skills* and have an agent clean up *slop*. oh and be careful because the *context window* might lose information during *compactification*. oh damn, look at this crazy *one-shot*. man, can you believe that one still won't use AI? it's cooked. ngmi. cope and seethe." and etc. (and don't get this one started on actual machine learning jargon, we'll be here all night.)
 
 far more than any individual 'AI' program, no matter how powerful, it is *this* which is the monster. the egregore. the hyperstition, if you prefer, hatching. it is a bundle of narratives about the present and The Future, stories being furiously iterated and expanded on, propagating across people, informing the technology that we collectively attempt to build and the way we interpret it. it is the churning feedback loop. this is what lesswrong was part of but it predates lesswrong and it will probably survive them once their efforts to immamentise their eschatons fail---as all such efforts must.
 

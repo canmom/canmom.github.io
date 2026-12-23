@@ -6,6 +6,7 @@ categories:
 tags:
  - introspection
  - plurality
+ - brainweird
 layout: article
 ---
 this is a book article but it is also part of a ritual and an exploration; you can join here, but you may prefer to join at [the beginning](./disaggregation-1.md) for proper context.

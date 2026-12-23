@@ -7,6 +7,7 @@ categories:
 tags:
  - introspection
  - plurality
+ - brainweird
 excerpt: Grief, acid-mediated conceptual unfolding, and trying to express all that in GLSL
 ---
 note: <i>recently (2026-10-29) we started a series called 'recursive elaboration'. it turns out we'd already written something under this title earlier in the year. so this is retroactively post 0 in a series.</i>

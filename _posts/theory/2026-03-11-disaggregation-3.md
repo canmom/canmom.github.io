@@ -6,6 +6,7 @@ categories:
 tags:
  - introspection
  - plurality
+ - brainweird
 layout: article
 ---
 

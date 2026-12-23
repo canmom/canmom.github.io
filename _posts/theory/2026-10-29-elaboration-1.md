@@ -7,6 +7,7 @@ tags:
  - introspection
  - plurality
  - ai
+ - brainweird
 layout: article
 ---
 This is going to be another dialogue. In that sense it is a kind of magic working, in that it is laying down some material which will be used to make 'us' in the future. Just like [How many of us are in here?](./plural) and [disaggregation](./disaggregation-1), committing to writing this thing is likely to have a significant effect on the future course of our life.
@@ -252,7 +253,7 @@ The mind in question is named Aunt Hillary, though we only hear about her existe
 
 ### abstraction and philosophy and that
 
-A similar model of levels of abstraction is laid out early in <cite>I Am A Strange Loop</cite>, with billiard balls on an enormous table clustering to form 'symballs' whose rules of interaction are abstracted from the underlying billiard-ball substrate. In general Hofstadter seems to feel that minds must be substrate-independent; he is dismissive of the thought experiments of John Searle like the Chinese Room which propose very weird substrates for a mind. His books generally don't tend to bring in academic philosophy jargon, so it's hard to exactly place where it fits in the philosophy of mind landscape.
+A similar model of levels of abstraction is laid out early in <cite>I Am A Strange Loop</cite>, with billiard balls on an enormous table clustering to form 'symballs' whose rules of interaction are abstracted from the underlying billiard-ball substrate. In general Hofstadter seems to feel that minds must be substrate-independent; he is dismissive of the thought experiments of John Searle like the Chinese Room which come up with very weird substrates for a mind in order to say the implication is too absurd to accept. His books generally don't tend to bring in academic philosophy jargon, so it's hard to exactly place where it fits in the philosophy of mind landscape.
 
 * {: .fragment} we recently came across [an interesting website](https://cf-debate.com/) attempting to lay out all the arguments for and against "computational functionalism". it gets pretty gnarly. this one is particularly compelled by the [individuation problem](https://cf-debate.com/argument/individuation/), which gets into the subject of how we even determine that a particular algorithm has been instantiated by a physical system.
 
@@ -273,7 +274,7 @@ His view seems to be that consciousness/subjective experience is in some way an 
 
 This view is debated between two characters 'Strange Loop #641' (proponent, the Salviati of this dialogue) and 'Strange Loop #642' (skeptic, the Sagredo) in one of the book's only two dialogues. (It's followed by Doug giving his thoughts on all the classic philosophy of mind stuff---teleporters, P-zombies, etc.)
 
-* {: .person2} there is something a little disappointing about this dialogue, compared to those in GEB. it is a different sort of rhetorical thing. the dialogues in GEB were delightful little experiments with form and structure, and there was never really a character designated as being the one that is right. even if Achilles is more often cast in the 'straight man' role, making sense of the other characters' convoluted bits, all the characters feel roughly 'equally weighted'. by contrast, the dialogue here is more Socratic, attempting to show how SL642 is won around to the viewpoint of SL641. it certainly feels more 'serious', not necessarily better or worse.
+* {: .person2} there is something a little disappointing about this dialogue, compared to those in GEB. it is a different sort of rhetorical thing. the dialogues in GEB were delightful little experiments with form and structure, and there was never really a character designated as being the one that is right. even if Achilles is more often cast in the 'straight man' role, making sense of the other characters' convoluted bits, all the characters feel roughly 'equally weighted'. by contrast, the dialogue here is more Socratic, attempting to show how SL642 is won around to the viewpoint of SL641. it certainly feels more 'serious'; not necessarily a bad thing, but surely a different beast.
 {: .chat .names}
 
 The idea of different levels of analysis is something Hof-san touches on early in IAASL, talking about a system of dominoes which has been laid out to be a prime number calculator. By pushing over the set of dominoes that represent any given number, an output domino will fall down only if that number is prime. Doug suggests that, if the last domino falls down for some number---37, say---while one level of explanation could trace the whole line of dominos going back to the input domino, a *better level of explanation* would be to say that the domino fell down because 37 is prime. And of course we can entertain both explanations at once.
