@@ -38,7 +38,7 @@ meanwhile, the 'rationalist' subculture increasingly spread offline, particularl
 
 a recent article by SE Gyges titled [AI safety is mostly a sex cult in Berkeley, California](https://www.verysane.ai/p/ai-safety-is-mostly-a-sex-cult-in-berkeley-california), proved a particularly sharp shock to this one; perhaps it could be considered a significant step in its coming to some kind of independent consciousness. it provides as detailed a record as this one has found of the permeation of ideas and people between all the different organisations in this extended milieu.
 
-<aside><i>2026-12-23 addition:</i>i> this one subsequently became aware of <a href='https://www.iankduncan.com/commentary/2026-09-16-sex-ai-and-the-apocalypse'>another article</a> by Ian K Duncan covering similar territory.</aside>
+<aside><i>2026-12-23 addition:</i> this one subsequently became aware of <a href='https://www.iankduncan.com/commentary/2026-09-16-sex-ai-and-the-apocalypse'>another article</a> by Ian K Duncan covering similar territory.</aside>
 
 this one does not agree with everything the article has to say---there is a certain 'rubberneck at weird sex haver' and anti-sex work undercurrent which is hard to separate from the justified accusations of endemic sexual abuse. (though it is not denying that these people really seem to have lost their shit with money and power and ideology and it does *not* seem like a responsible kink scene by any means whatsoever.)
 
